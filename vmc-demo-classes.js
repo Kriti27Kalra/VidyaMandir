@@ -23,24 +23,10 @@ if (window.location.origin == "https://stgvmcweb.vidyamandir.com" || window.loca
 
 
 
-/* Ready state */
-/*
-Value   State               Description
-0       UNSENT              Client has been created. open() not called yet.
-1       OPENED              open() has been called.
-2       HEADERS_RECEIVED    send() has been called, and headers and status are available.
-3       LOADING             Downloading; responseText holds partial data.
-4       DONE                The operation is complete.
-*/
-/* API - HTTP - XML HTTP Request */
+
 
 var requestInProcessing = 0;
-// function showLoader() {
-// 	if (requestInProcessing <= 0) {
-// 		return;
-// 	}
-// 	document.getElementById("processing_overlay").hidden = false;
-// }
+
 
 function hideLoader() {
 	if (requestInProcessing > 0) {

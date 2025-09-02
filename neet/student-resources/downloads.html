@@ -2,7 +2,6 @@
 <html class="no-js" lang="zxx">
 
 
-<!-- Mirrored from www.vidyamandir.com/neet/student-resources/downloads.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:13:05 GMT -->
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -49,14 +48,7 @@
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="stylesheet" href="../assets/css/branch.css">
   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-X4BBZFR5VB"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-X4BBZFR5VB');
-</script>
     <style>
 
 
@@ -489,11 +481,7 @@
 </head>
 
 <body>
-    <!--[if lte IE 9]>
-        <p class="browserupgrade">You are using an <strong>outdated</strong> browser. Please <a href="https://browsehappy.com/">upgrade your browser</a> to improve your experience and security.</p>
-  <![endif]-->
-
-
+   
 
     <!--********************************
         Code Start From Here 
@@ -782,7 +770,6 @@ Event Area
                 }
                 var recirdturl = "../query-thank-you49de.php?name="+fullName+"&email="+emailAddress+"&mobile="+mobileNumber+"&course="+course+"&mode="+mode+"&centered="+preferred_center+"&select_region_state="+state+"&select_city_state="+city+"&submit=Submit";
     
-               // var recirdturl = "query-thank-you.php?name="+fullName+"&email="+emailAddress+"&mobile="+mobileNumber+"&course="+course+"&mode="+mode+"&select_region_state="+state+"&select_city_state="+city+"&submit=Submit";
     
                 var prdAPI = window.location.href;
                 var apiName = "/vmc/insertleadSquardRequest";
@@ -947,19 +934,7 @@ Event Area
                 if (this.status === 200) {
                     var apiResponse = JSON.parse(this.response);
                    alert("thanks");
-                    // console.log(apiResponse)
-                   /* if (apiResponse.response == null) {
-                        console.log(apiResponse.error)
-                        alert(apiResponse.error.errorMessage);
-    
-                    } else if (apiResponse.response.status == "Success") {
-                        console.log("Success.");
-                        window.location = prdUrl;
-                    } else {
-    
-                        console.log("Some error occured in leadsquared api ", apiUrl);
-    
-                    }*/
+                    
     
                 } else if (this.status === 0) {
                     console.log("The computer appears to be offline.");
@@ -978,8 +953,7 @@ Event Area
         }
         
         xhttp.send(payload);
-       // alert("test");
-       // $(".showmessage").text("Yoour Enquiry successfully submitted.");
+       
        window.location.href=recirdturl;
         event.preventDefault();
          return false;
@@ -1042,5 +1016,4 @@ Event Area
 </script>
 </body>
 
-<!-- Mirrored from www.vidyamandir.com/neet/student-resources/downloads.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:13:09 GMT -->
 </html>

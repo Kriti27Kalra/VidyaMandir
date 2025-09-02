@@ -19,16 +19,7 @@ var selectedRegion = null;
 var regionList = [];
 var countryCode = "IN";
 
-/* Ready state */
-/*
-Value   State               Description
-0       UNSENT              Client has been created. open() not called yet.
-1       OPENED              open() has been called.
-2       HEADERS_RECEIVED    send() has been called, and headers and status are available.
-3       LOADING             Downloading; responseText holds partial data.
-4       DONE                The operation is complete.
-*/
-/* API - HTTP - XML HTTP Request */
+
 
 
 
@@ -90,13 +81,7 @@ function pageLoaded() {
     getMarketPlaceRegionsForCountry();
 }
 
-// $('#city1').Click(function(){
-// 	if(selectedRegion == 0){
-// 		$('#select_region_error').innerHTML('Please select state first');
-// 	}
-// });
 
-/* User data */
 
 function prepareRegionOptionsSelection(regionList) { //need
     var regionChoice = document.getElementById("select_region");
@@ -675,54 +660,7 @@ function startLeadProcessCourse(i) {
 
     }
 
-/*var prdAPI = "https://www.vidyamandir.com/Ekalavya-1-Year-Droppers-K.html";
 
-
-    var splitNames = fullName.split(" ");
-    if (splitNames.length > 1) {
-        firstName = splitNames.slice(0, splitNames.length - 1).join(" ");
-        lastName = splitNames[splitNames.length - 1];
-    } else {
-        firstName = fullName;
-        lastName = "";
-    }
-
-    var apiName = "/vmc/insertleadSquardRequest";
-
-    var json = [
-
-        {
-            "Attribute": "FirstName",
-            "Value": firstName
-        },
-        {
-            "Attribute": "LastName",
-            "Value": lastName
-        },
-
-        {
-            "Attribute": "Phone",
-            "Value": mobileNumber
-        },
-
-        {
-            "Attribute": "Source",
-            "Value": leadSource
-        },
-        {
-            "Attribute": "source_URL_kota",
-            "Value": prdAPI
-        }
-
-    ];
-    var jsonStr = JSON.stringify(json);
-    var headers = {
-        "Content-Type": "application/json",
-        "SupportedApiVersion": 1
-    };
-
-
-    callLeadApi("POST", apiName, prdAPI, headers, jsonStr);*/
     
 
     

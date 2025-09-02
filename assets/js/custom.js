@@ -8,7 +8,7 @@ $(function () {
     $("#headerfilenew").load("https://www.vidyamandir.com/header-org.html");
     $("#headerfilenew").load("https://www.vidyamandir.com/header-org.html");
     $("#headerfilesale").load("https://www.vidyamandir.com/header-SALE.html");
-    $("#footerfile").load("https://www.vidyamandir.com/footer.html");
+    $("#footerfile").load("footer.html");
     $("#footerlayout").load("footer-layout.html");
     $("#headertop").load("header-topnav.html");
     $("#nav-program").load("nav-program.html");

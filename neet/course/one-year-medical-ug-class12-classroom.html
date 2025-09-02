@@ -2,7 +2,6 @@
 <html class="no-js" lang="zxx">
 
 
-<!-- Mirrored from www.vidyamandir.com/neet/course/one-year-medical-ug-class12-classroom.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:13:13 GMT -->
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
@@ -988,9 +987,9 @@ Event Area
     
     
            <script type="text/javascript">
-               var npf_d = 'https://vidyamandirclasses.in8.nopaperforms.com/',
+               var npf_d = 'https://vidyamandirclasses.in8.nopaperforms.com/';
                    'https://vidyamandirclassesoffline.in8.nopaperforms.com/';
-               var npf_c = '5875',
+               var npf_c = '5875';
                    '5876';
                var npf_m = '1';
                var s = document.createElement("script");
@@ -1152,14 +1151,7 @@ document.getElementById("mobile_error" + i).innerHTML = "";
 
 
 
-/*select_region = document.getElementById("classselect1").value.trim();
 
-if (select_region == undefined || select_region == null || select_region.length == 0 || select_region == 'Select Course') {
-    document.getElementById("classselect_error1").innerHTML = "Please select Course";
-    return true;
-}
-
-document.getElementById("classselect_error1").innerHTML = "";*/
 
 select_mode = document.getElementById("selectmode").value.trim();
 
@@ -1215,19 +1207,7 @@ function callApiForLead(requestType, apiUrl, prdUrl, recirdturl, headers, payloa
             if (this.status === 200) {
                 var apiResponse = JSON.parse(this.response);
                alert("thanks");
-                // console.log(apiResponse)
-               /* if (apiResponse.response == null) {
-                    console.log(apiResponse.error)
-                    alert(apiResponse.error.errorMessage);
-
-                } else if (apiResponse.response.status == "Success") {
-                    console.log("Success.");
-                    window.location = prdUrl;
-                } else {
-
-                    console.log("Some error occured in leadsquared api ", apiUrl);
-
-                }*/
+                
 
             } else if (this.status === 0) {
                 console.log("The computer appears to be offline.");
@@ -1246,7 +1226,6 @@ function callApiForLead(requestType, apiUrl, prdUrl, recirdturl, headers, payloa
     }
     
     xhttp.send(payload);
-   // $(".showmessage").text("Yoour Enquiry successfully submitted.");
    window.location.href=recirdturl;
     event.preventDefault();
      return false;
@@ -1281,5 +1260,4 @@ function callApiForLead(requestType, apiUrl, prdUrl, recirdturl, headers, payloa
 </body>
 
 
-<!-- Mirrored from www.vidyamandir.com/neet/course/one-year-medical-ug-class12-classroom.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:13:14 GMT -->
 </html>
