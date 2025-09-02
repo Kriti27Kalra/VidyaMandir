@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+
+<html>
+
+
+<!-- Mirrored from www.vidyamandir.com/vmc-demo-classes.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:21:34 GMT -->
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport"
+        content="width=device-width,minimum-scale=1,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="description"
+        content="VMC Online is a platform that brings the full VMC Classroom experience online. This helps students learn from the best Teachers in India using the best resources including scientifically developed study material. Now study and Clear IIT-JEE/NEET even from home. Students can browse through Demo Online lectures so they can experience best quality education from our Top faculty members, mostly from premier colleges in India, helping students accomplish their goals.">
+    <title>VMC Online | Experience Classroom Online | Vidyamandir Classes</title>
+
+    <link rel="shortcut icon" href="favicon.ico">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
+
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" type="text/css"
+        href="cdnjs.cloudflare.com/ajax/libs/lightgallery/1.6.11/css/lightgallery.min.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css">
+
+    <!-- Bootstrap core CSS -->
+
+    <link href="https://fonts.googleapis.com/css?family=Catamaran:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Lato:100,100i,300,300i,400,400i,700,700i,900,900i"
+        rel="stylesheet">
+    <!-- Google Tag Manager -->
+
+    <script>
+        (function (w, d, s, l, i) {
+            w[l] = w[l] || [];
+            w[l].push({
+                "gtm.start": new Date().getTime(),
+                event: "gtm.js"
+            });
+            var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s),
+                dl = l != "dataLayer" ? "&l=" + l : "";
+            j.async = true;
+            j.src = "www.googletagmanager.com/gtm5445.html?id=" + i + dl;
+            f.parentNode.insertBefore(j, f);
+        })(window, document, "script", "dataLayer", "GTM-TJZHX5Q");
+    </script>
+
+</head>
+
+<body>
+    <!-- Google Tag Manager (noscript) -->
+
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJZHX5Q" height="0" width="0"
+            style="display: none; visibility: hidden"></iframe></noscript>
+
+    <header id="headerfile"></header>
+
+    <section class="bg-primary py-5">
+        <div class="container">
+            <div class="flex-row">
+                <div class="flex-col flex-col-12 text-white" data-duration="1000ms" amp-fx="fade-in fly-in-left">
+
+                    <h3 class="mb-4 display-4 text-yellow"> VMC Online </h3>
+                    <p class="mb-4" data-aos="fade-right" data-aos-delay="100">
+                        VMC Online is a platform that brings the full VMC Classroom experience online. This helps
+                        students learn from the best Teachers in India using the best resources including scientifically
+                        developed study material. Now study and Clear IIT-JEE/NEET even
+                        from home. Students can browse through Demo Online lectures so they can experience best quality
+                        education from our Top faculty members, mostly from premier colleges in India, helping students
+                        accomplish their goals.
+                    </p>
+
+                    <a href="#" data-toggle="modal" data-target="#bookdemo" class="btn btn-yellow btn-lg">BOOK FOR DEMO
+                        CLASS</a>
+                </div>
+
+
+            </div>
+            <!--./col-->
+
+        </div>
+        <!--./row-->
+
+
+
+
+        </div>
+        <!--./container-->
+    </section>
+
+    <style>
+        ul#lightgallery {
+            padding: 0;
+            list-style: none;
+            margin: 0;
+        }
+
+        li.video-class-box {
+            padding: 12px;
+            /*width: 25%;*/
+            position: relative;
+            overflow: hidden;
+            border-radius: 6px;
+            box-shadow: 0 0 6px 0 #00000014;
+            background: #fff;
+            margin: 4px;
+        }
+
+        li.video-class-box tag {
+            position: absolute;
+            z-index: 3;
+            font-size: 14px;
+            background: #8cce7b;
+            color: #fff;
+            box-shadow: 0 0 4px 0 #ffffff69;
+            border-radius: 4px;
+            padding: 4px 10px;
+            top: 10px;
+            left: 10px;
+            display: inline-block;
+        }
+
+        li.video-class-box div.poster-img-holder {
+            height: 200px;
+            border-top-right-radius: 6px;
+            border-top-left-radius: 6px;
+            overflow: hidden;
+            margin: -12px -12px 0;
+        }
+
+        li.video-class-box div.info {
+            padding: 10px 0 0;
+        }
+
+        li.video-class-box div.info small {
+            color: #007bff;
+            padding: 6px 8px 6px 0;
+        }
+
+        li.video-class-box div.info p.desc {
+            font-size: 16px;
+            line-height: 1.5;
+            color: gray;
+            min-height: 48px;
+        }
+
+        li.video-class-box div.info h5.tutor {
+            font-weight: bold;
+            font-size: 16px;
+            margin: 0;
+        }
+
+        #lightgallery .owl-nav {
+            position: absolute;
+            top: calc(50% - 45px);
+            width: 100%;
+        }
+
+        #lightgallery .owl-nav>button {
+            font-size: 60px !important;
+            left: -20px;
+            position: absolute;
+            color: #fff;
+            width: 50px;
+            height: 50px;
+            background: #00000070;
+            border-radius: 50%;
+            line-height: 0;
+            outline: 0;
+        }
+
+        #lightgallery .owl-nav>button.owl-next {
+            left: auto;
+            right: -20px;
+        }
+
+        #lightgallery .owl-nav>button>span {
+            line-height: 0;
+            height: 11px;
+            display: block;
+        }
+
+        #accordian p a {
+            position: relative;
+            color: #1c1950;
+            font-weight: 600;
+            white-space: normal;
+        }
+
+        #accordian p a:after {
+            content: '-';
+            position: absolute;
+            font-size: 35px;
+            right: 15px;
+            top: 0;
+            line-height: 1;
+        }
+
+        #accordian p a.collapsed:after {
+            content: '+';
+        }
+    </style>
+
+    <section class="py-5 px-4">
+        <div class="container" style="padding:0">
+            <div class="flex-row">
+
+                <div class="col-sm-12" style="padding:0">
+
+
+                    <div class="flex-col flex-col-12" data-duration="2000ms" amp-fx="fade-in fly-in-left">
+                        <h3 class="text-center section-heading">Get a glimpse of the Live Online Classes Demo.<br>
+                            Browse videos for your classes.</h3>
+
+                        <div id="accordian">
+
+
+
+                            <aside>
+
+                                <p>
+                                    <a class="btn btn-light d-block" data-toggle="collapse" href="#collapse2">VMC ONLINE
+                                        DEMO VIDEOS FOR FOUNDATION (STUDENTS GOING TO CLASS 9th & 10th ) </a>
+
+                                </p>
+                                <div class="show active" id="collapse2" data-parent="#accordian">
+                                    <ul id="lightgallery" class="owl-carousel">
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=-l52Uelpwus">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/-l52Uelpwus/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/-l52Uelpwus/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 7</small>
+                                                <p class="desc">Temperature Chapter</p>
+                                                <h5 class="tutor">Aditi Ma'am</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=pGfClUDVxIs">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/pGfClUDVxIs/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/pGfClUDVxIs/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Kirchhoff's Circuit Laws</p>
+                                                <h5 class="tutor">Jitin Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=_sdozIRTzqo">
+                                            <tag>Maths</tag>
+                                            <img src="img.youtube.com/vi/_sdozIRTzqo/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/_sdozIRTzqo/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Quadratic Formula</p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=gEVaVM0MqTg">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/gEVaVM0MqTg/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/gEVaVM0MqTg/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Extraction of metals</p>
+                                                <h5 class="tutor">Swati Ma'm</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=UZtxk0iulgI">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/UZtxk0iulgI/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/UZtxk0iulgI/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Acids Bases and pH</p>
+                                                <h5 class="tutor">Mayank Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=gtJSBUz1jLo">
+                                            <tag>Maths</tag>
+                                            <img src="img.youtube.com/vi/gtJSBUz1jLo/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/gtJSBUz1jLo/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Basic Proportionality Theorem</p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=3z7VxdP6GGY">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/3z7VxdP6GGY/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/3z7VxdP6GGY/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Mirror Formula and Magnification</p>
+                                                <h5 class="tutor">Abhishek Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=Z8Z6fj5VH70">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/Z8Z6fj5VH70/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/Z8Z6fj5VH70/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Heredity and Evolution, Sex Determination</p>
+                                                <h5 class="tutor">Sanjana Ma'm</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=9ID7fYqX1iw">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/9ID7fYqX1iw/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/9ID7fYqX1iw/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Breathing and Exchange of Gases</p>
+                                                <h5 class="tutor">Abhimanyu Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=BC3VUDxqKl0">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/BC3VUDxqKl0/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/BC3VUDxqKl0/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Our Environment, Ecosystem</p>
+                                                <h5 class="tutor">Sanjana Ma'm</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=cEyriP5tmqc">
+                                            <tag>Mathematics</tag>
+                                            <img src="img.youtube.com/vi/cEyriP5tmqc/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/cEyriP5tmqc/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 9</small>
+                                                <p class="desc">Mid Point Theorem </p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./class9-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=MAuSW07r2X8">
+                                            <tag>Mathematics</tag>
+                                            <img src="img.youtube.com/vi/MAuSW07r2X8/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/MAuSW07r2X8/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 9</small>
+                                                <p class="desc">Remainder Theorem </p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./class9-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=P1dRGfOxIY8">
+                                            <tag>Science</tag>
+                                            <img src="img.youtube.com/vi/P1dRGfOxIY8/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/P1dRGfOxIY8/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 9</small>
+                                                <p class="desc">Diversity in Living Organism</p>
+                                                <h5 class="tutor">Sanjana Ma'am</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=cFwQj9xiB9A">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/cFwQj9xiB9A/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/cFwQj9xiB9A/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 9</small>
+                                                <p class="desc">Equations of Motion</p>
+                                                <h5 class="tutor">Deepak Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=OTtIwZFuxBs">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/OTtIwZFuxBs/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/OTtIwZFuxBs/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Modern Periodic Table</p>
+                                                <h5 class="tutor">Swati Bathla</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=65KUAc5qQBo">
+                                            <tag>Mathematics </tag>
+                                            <img src="img.youtube.com/vi/65KUAc5qQBo/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/65KUAc5qQBo/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Apollonius's Theorem</p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=vzp65pAyAgE">
+                                            <tag>Mathematics </tag>
+                                            <img src="img.youtube.com/vi/vzp65pAyAgE/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/vzp65pAyAgE/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Distance Formula</p>
+                                                <h5 class="tutor">Nitish Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=8YyLGcLUXVM">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/8YyLGcLUXVM/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/8YyLGcLUXVM/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Electric Power and Heating Effects of Current</p>
+                                                <h5 class="tutor">Deepak Sir</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=shegcWEnvag">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/shegcWEnvag/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/shegcWEnvag/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">How do Organisms Reproduce</p>
+                                                <h5 class="tutor">Sanjana Ma'm </h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=cFwQj9xiB9A">
+                                            <tag>Physics </tag>
+                                            <img src="img.youtube.com/vi/cFwQj9xiB9A/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/cFwQj9xiB9A/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Equations of Motion</p>
+                                                <h5 class="tutor">Deepak Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+
+                                        <!--./class9-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=1bM71dKgE30">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/1bM71dKgE30/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/1bM71dKgE30/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 9</small>
+                                                <p class="desc">Introduction to Momentum</p>
+                                                <h5 class="tutor">Jitin Bhaiya</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./class9-->
+                                        <li class="video-class-box"
+                                            data-src="https://www.youtube.com/watch?v=Cqturykijx0">
+                                            <tag>Science </tag>
+                                            <img src="img.youtube.com/vi/Cqturykijx0/0.jpg" class="d-none">
+                                            <div class="poster-img-holder"
+                                                style="background: url( 'img.youtube.com/vi/Cqturykijx0/0.jpg') 0/150% no-repeat;">
+                                            </div>
+                                            <div class="info">
+                                                <small>Class 10</small>
+                                                <p class="desc">Light and Shadows </p>
+                                                <h5 class="tutor">Aditi Ma'am</h5>
+
+                                            </div>
+                                        </li>
+                                        <!--./-->
+                                    </ul>
+                                    <!--./class10-->
+                                </div>
+
+                            </aside>
+                            <!---./---->
+
+                            <p>
+                                <a class="btn btn-light d-block collapsed" data-toggle="collapse" href="#collapse3">VMC
+                                    ONLINE DEMO VIDEOS FOR STUDENTS GOING TO CLASS 11th
+
+                                </a>
+
+                            </p>
+                            <div class="collapse" id="collapse3" data-parent="#accordian">
+                                <ul id="lightgallery" class="lightgallery owl-carousel">
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=8m0XotC8Gb4">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/8m0XotC8Gb4/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/8m0XotC8Gb4/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Photosynthesis in Higher Plants</p>
+                                            <h5 class="tutor">Sanjana Ma'm</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=iZNt-i3_Cb8">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/iZNt-i3_Cb8/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/iZNt-i3_Cb8/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Morphology of Flowering Plants, Flower</p>
+                                            <h5 class="tutor">Sanjana Ma'm</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=1xomWoYyilI">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/1xomWoYyilI/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/1xomWoYyilI/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Biomolecules</p>
+                                            <h5 class="tutor">Abhimanyu Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=0BVVLcIkKXk">
+                                        <tag>Physics</tag>
+                                        <img src="img.youtube.com/vi/0BVVLcIkKXk/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/0BVVLcIkKXk/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Friction on Block Placed on Inclined Plane</p>
+                                            <h5 class="tutor">Abhishek Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=lYEHIo_Smm4">
+                                        <tag>Chemistry</tag>
+                                        <img src="img.youtube.com/vi/lYEHIo_Smm4/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/lYEHIo_Smm4/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Hybridisation </p>
+                                            <h5 class="tutor">Swati Ma'm</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=rifqeomgKWY">
+                                        <tag>Chemistry</tag>
+                                        <img src="img.youtube.com/vi/rifqeomgKWY/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/rifqeomgKWY/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Mole Concept </p>
+                                            <h5 class="tutor">Mayank Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=fy6u5fM4ZrY">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/fy6u5fM4ZrY/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/fy6u5fM4ZrY/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Morphology of Flowering Plants</p>
+                                            <h5 class="tutor">Sanjana Ma'm</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=VgbrdfuRqbw">
+                                        <tag>Chemistry</tag>
+                                        <img src="img.youtube.com/vi/VgbrdfuRqbw/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/VgbrdfuRqbw/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Ionisation Energy </p>
+                                            <h5 class="tutor">Swati Bathla</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=_i-gvAhfZrY">
+                                        <tag>Physics </tag>
+                                        <img src="img.youtube.com/vi/_i-gvAhfZrY/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/_i-gvAhfZrY/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Centripetal Force</p>
+                                            <h5 class="tutor">Deepak Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=lYlMdk7Ev88">
+                                        <tag>Physics </tag>
+                                        <img src="img.youtube.com/vi/lYlMdk7Ev88/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/lYlMdk7Ev88/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 11</small>
+                                            <p class="desc">Newton's Second Law of Motion</p>
+                                            <h5 class="tutor">Karunesh Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                </ul>
+                                <!--./class11-->
+                            </div>
+
+                            <!---./---->
+
+                            <p>
+                                <a class="btn btn-light d-block collapsed" data-toggle="collapse" href="#collapse4"
+                                    role="button">VMC ONLINE DEMO VIDEOS FOR STUDENTS GOING TO CLASS 12th
+
+                                </a>
+
+                            </p>
+                            <div class="collapse" id="collapse4" data-parent="#accordian">
+                                <ul id="lightgallery" class="owl-carousel">
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=B4qGV7nYwAs">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/9ID7fYqX1iw/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/9ID7fYqX1iw/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Human Reproduction</p>
+                                            <h5 class="tutor">Abhimanyu Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=zGEoS94mhuA">
+                                        <tag>Chemistry</tag>
+                                        <img src="img.youtube.com/vi/zGEoS94mhuA/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/zGEoS94mhuA/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Synergic Bonding</p>
+                                            <h5 class="tutor">Swati Ma'am</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=NbesqtHb_8M">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/NbesqtHb_8M/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/NbesqtHb_8M/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Strategies for Enhancement in Food Production</p>
+                                            <h5 class="tutor">Abhimanyu Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=u62qocYipIo">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/u62qocYipIo/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/u62qocYipIo/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Sexual Reproduction in Flowering Plants</p>
+                                            <h5 class="tutor">Sanjana Ma'am</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=MrqNjt5n4Lw">
+                                        <tag>Biology</tag>
+                                        <img src="img.youtube.com/vi/MrqNjt5n4Lw/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/MrqNjt5n4Lw/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Grignard Reagent as a Base</p>
+                                            <h5 class="tutor">Swati Bathla</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=Bt46xHnxHHI">
+                                        <tag>Physics</tag>
+                                        <img src="img.youtube.com/vi/Bt46xHnxHHI/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/Bt46xHnxHHI/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Electric Dipole and Torque on Electric Dipole </p>
+                                            <h5 class="tutor">Jitin Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+                                    <li class="video-class-box" data-src="https://www.youtube.com/watch?v=d5JFyVTODZ0">
+                                        <tag>Physics</tag>
+                                        <img src="img.youtube.com/vi/d5JFyVTODZ0/0.jpg" class="d-none">
+                                        <div class="poster-img-holder"
+                                            style="background: url( 'img.youtube.com/vi/d5JFyVTODZ0/0.jpg') 0/150% no-repeat;">
+                                        </div>
+                                        <div class="info">
+                                            <small>Class 12</small>
+                                            <p class="desc">Electric Field Intensity </p>
+                                            <h5 class="tutor">Karunesh Bhaiya</h5>
+
+                                        </div>
+                                    </li>
+                                    <!--./-->
+
+                                </ul>
+                                <!--./class12-->
+                            </div>
+
+                            <!---./---->
+                        </div>
+                        <!--./-->
+                    </div>
+                    <!--./row-->
+                </div>
+                <!--./container-->
+    </section>
+
+
+
+
+    <!--Online Subscriptions-->
+    <div id="online-subscription"></div>
+    <!--./Online Subscriptions-->
+
+    <section class="py-5">
+        <div class="container">
+            <div class="bg-yellow text-center p-4">
+                <h3 class="mb-4">Want to consult our Student Counsellor ? <br> CALL <b><a style="color: #1c1950"
+                            href="tel:9818795768">9818795768</a></b>
+                </h3>
+                <div class="text-center">
+                    <a href="#" data-toggle="modal" data-target="#bookdemo" class="btn btn-lg btn-primary">BOOK FOR DEMO
+                        CLASS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footerfile" class="p-0"></div>
+
+</body>
+<!---->
+<!--Zoho Form CSS-->
+
+<!-- Modal Full Payment & GET 50% Discount-->
+<div class="modal fade" id="bookdemo" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+    aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="exampleModalLongTitle">Book Demo Class</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form name="userDetails" id="userDetails">
+                    <label for="name">Name<span style="color: red">*</span></label><br>
+                    <input class="form-control" type="text" id="name1" name="name" required>
+                    <span id="fullname_error1" class="validation_error"></span><br>
+                    <label for="mobile">Mobile<span style="color: red">*</span></label><br>
+                    <input class="form-control" type="text" id="mobile1" name="mobile" required>
+                    <span id="mobile_error1" class="validation_error"></span><br>
+                    <label for="email">Email<span style="color: red">*</span></label><br>
+                    <input class="form-control" type="email" id="email1" name="email" required>
+                    <span id="email_error1" class="validation_error"></span><br>
+                    <label for="city">City<span style="color: red">*</span></label><br>
+                    <input class="form-control" type="text" id="city1" name="city" required>
+                    <span id="city_error1" class="validation_error"></span><br>
+                    <label for="course">Course<span style="color: red">*</span></label><br>
+                    <select class="form-control" type="text" id="course1" name="course" required>
+                        <option disabled="" selected="">Select Course</option>
+                        <option value="JEE">JEE</option>
+                        <option value="NEET">NEET</option>
+                    </select>
+                    <span id="course_error1" class="validation_error"></span><br>
+                    <input type="hidden" id="source1" name="source" value="VMC - BOOK DEMO CLASS">
+                    <input type="hidden" id="pid1" name="pid" value="">
+                    <input type="hidden" id="couponCode1" name="couponCode" value="">
+                    <div style="text-align: center;">
+                        <input type="button" class="btn btn-primary"
+                            style="font-size: 22px;background: #ffca08;color: #333;margin:15px auto 0;border-color: #ffca08;"
+                            onclick="startLeadProcess(1)" value="Register Now">
+                    </div>
+                    <!-- <input type="reset" class="btn btn-light" value="RESET"> -->
+                </form>
+                <!--<script src='https://crm.zoho.in/crm/WebFormServeServlet?rid=921977a41db05c204b91efdfac875367da4baf66a5e7e752dc230326321b0c73gid3d86f87765b36a8bf6f62e1163a4e7d055d1bd680941658651b8024e9de819fa&script=$sYG'></script>-->
+
+            </div>
+
+        </div>
+    </div>
+</div>
+<!--./-->
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/bootstrap.min.js"></script>
+<script src="cdnjs.cloudflare.com/ajax/libs/lightgallery/1.6.11/js/lightgallery-all.min.js"></script>
+<script src="assets/js/owl.carousel.js"></script>
+<script src="assets/js/custom.js"></script>
+<!-- <script src="https://www.vidyamandir.com/assets/js/custom.js"></script> -->
+<script src="vmc-demo-classes.js"></script>
+<script>
+    $(document).ready(function () {
+        $('.owl-carousel').lightGallery({
+            selector: '.video-class-box',
+            share: false,
+        });
+    });
+    $('.owl-carousel').owlCarousel({
+        loop: false,
+        autoplay: true,
+        arrows: false,
+        nav: true,
+        responsiveClass: true,
+        TimeoutSpeed: 5000,
+        margin: 10,
+        responsive: {
+            0: {
+                items: 1
+            },
+            600: {
+                items: 4
+            }
+        }
+    });
+</script>
+
+
+<!-- Mirrored from www.vidyamandir.com/vmc-demo-classes.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 01 Sep 2025 04:22:11 GMT -->
+</html>
